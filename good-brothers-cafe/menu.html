@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu – The Good Brothers Cafe Lounge</title>
+    <meta name="description" content="Explore our delicious brunch offerings, fresh pancakes, French toast, and specialty drinks at The Good Brothers Cafe Lounge in Reading.">
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="index.html" class="logo-link">
+                <div class="logo-circle">
+                    <span class="cafe-text">cafe</span>
+                    <span class="main-text">THE GOOD</span>
+                    <span class="main-text">BROTHERS</span>
+                    <span class="sub-text">Lounge</span>
+                    <span class="est-text">EST. 2026</span>
+                </div>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="index.html#about" class="nav-link">About Us</a></li>
+                <li><a href="menu.html" class="nav-link active">Menu</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-socials">
+                <a href="https://instagram.com" target="_blank" class="social-icon-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://tiktok.com" target="_blank" class="social-icon-btn" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                <a href="https://facebook.com" target="_blank" class="social-icon-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="mailto:hello@goodbrotherscafe.co.uk" class="social-icon-btn" aria-label="Email"><i class="far fa-envelope"></i></a>
+            </div>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Menu Page Hero -->
+    <section class="menu-header-banner">
+        <div class="container">
+            <span class="menu-tagline">Fresh &amp; Flavorful</span>
+            <h1>OUR BRUNCH MENU</h1>
+        </div>
+    </section>
+
+    <!-- Interactive Menu Section -->
+    <section class="menu-content-section">
+        <div class="container">
+            <!-- Menu Categories Navigation -->
+            <div class="menu-categories-nav">
+                <button class="menu-category-btn active" data-tab="brunch">Signature Brunch</button>
+                <button class="menu-category-btn" data-tab="sweet">Sweet &amp; Pancakes</button>
+                <button class="menu-category-btn" data-tab="drinks">Specialty Drinks</button>
+            </div>
+
+            <!-- Brunch Tab Panel -->
+            <div class="menu-items-panel active" id="brunch">
+                <div class="menu-items-grid">
+                    <!-- Item 1 -->
+                    <div class="menu-item-row">
+                        <div class="menu-item-top">
+                            <span class="menu-item-title-text">Good Brothers Mashup <span class="meal-tag" style="font-size: 0.55rem; padding: 1px 6px; margin-left: 6px; display: inline-block;">Halal</span></span>
+                            <span class="menu-item-price-text">£12.50</span>
+                        </div>
+                        <p class="menu-item-desc-text">Spicy Turkish sausage (sujuk) tossed with golden sautéed house potatoes, rich chipotle sauce, topped with a perfectly cooked fried egg.</p>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="menu-item-row">
+                        <div class="menu-item-top">
+                            <span class="menu-item-title-text">Old English Breakfast <span class="meal-tag" style="font-size: 0.55rem; padding: 1px 6px; margin-left: 6px; display: inline-block;">Halal</span></span>
+                            <span class="menu-item-price-text">£12.00</span>
+                        </div>
+                        <p class="menu-item-desc-text">Traditional breakfast with free-range eggs, turkey rashers, sausage, hash browns, and baked beans, served with toasted sourdough.</p>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="menu-item-row">
+                        <div class="menu-item-top">
+                            <span class="menu-item-title-text">Shakshuka <span class="meal-tag" style="font-size: 0.55rem; padding: 1px 6px; margin-left: 6px; display: inline-block; background-color: #61CE70;">Veggie</span></span>
+                            <span class="menu-item-price-text">£10.50</span>
+                        </div>
+                        <p class="menu-item-desc-text">Spiced roasted red pepper and tomato sauce with a fried egg, finished with fresh herbs and served with sourdough bread.</p>
+                    </div>
+                    <!-- Item 4 -->
+                    <div class="menu-item-row">
+                        <div class="menu-item-top">
+                            <span class="menu-item-title-text">Breakfast Burger <span class="meal-tag" style="font-size: 0.55rem; padding: 1px 6px; margin-left: 6px; display: inline-block;">Halal</span></span>
+                            <span class="menu-item-price-text">£11.00</span>
+                        </div>
+                        <p class="menu-item-desc-text">Beef patty with caramelized onions, house sauce, scrambled eggs, and melted cheese on a toasted brioche bun, served with house potatoes.</p>
+                    </div>
+                    <!-- Item 5 -->
+                    <div class="menu-item-row">
+                        <div class="menu-item-top">
+                            <span class="menu-item-title-text">Vegan Vibes <span class="meal-tag" style="font-size: 0.55rem; padding: 1px 6px; margin-left: 6px; display: inline-block; background-color: #00d084;">Vegan</span></span>
+                            <span class="menu-item-price-text">£11.50</span>
+                        </div>
+                        <p class="menu-item-desc-text">Fresh avocado, sautéed baby spinach, vegan sausage, crispy hash browns, baked beans, served with toasted sourdough bread.</p>
+                    </div>
+                    <!-- Item 6 -->
+                    <div class="menu-item-row">
+                        <div class="menu-item-top">
+                            <span class="menu-item-title-text">Turkish Eggs <span class="meal-tag" style="font-size: 0.55rem; padding: 1px 6px; margin-left: 6px; display: inline-block; background-color: #61CE70;">Veggie</span></span>
+                            <span class="menu-item-price-text">£10.00</span>
+                        </div>
+                        <p class="menu-item-desc-text">Two poached eggs resting on a bed of warm garlic Greek yoghurt, topped with spicy chili butter and fresh dill, served with sourdough.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sweet & Pancakes Tab Panel -->
+            <div class="menu-items-panel" id="sweet">
+                <div class="menu-items-grid">
+                    <!-- Item 1 -->
+                    <div class="menu-item-row">
+                        <div class="menu-item-top">
+                            <span class="menu-item-title-text">Biscoff French Toast <span class="meal-tag" style="font-size: 0.55rem; padding: 1px 6px; margin-left: 6px; display: inline-block; background-color: #61CE70;">Veggie</span></span>
+                            <span class="menu-item-price-text">£9.50</span>
+                        </div>
+                        <p class="menu-item-desc-text">A stack of thick brioche French toast, glazed in Lotus Biscoff cookie butter spread, topped with biscuit crumbs, fresh berries, and whipped mascarpone.</p>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="menu-item-row">
+                        <div class="menu-item-top">
+                            <span class="menu-item-title-text">Wild West Pancakes <span class="meal-tag" style="font-size: 0.55rem; padding: 1px 6px; margin-left: 6px; display: inline-block;">Halal</span></span>
+                            <span class="menu-item-price-text">£13.00</span>
+                        </div>
+                        <p class="menu-item-desc-text">Fluffy pancakes with maple butter, served with scrambled free-range eggs, turkey rashers, sausage, crispy hash browns, and baked beans.</p>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="menu-item-row">
+                        <div class="menu-item-top">
+                            <span class="menu-item-title-text">Nutella French Toast <span class="meal-tag" style="font-size: 0.55rem; padding: 1px 6px; margin-left: 6px; display: inline-block; background-color: #61CE70;">Veggie</span></span>
+                            <span class="menu-item-price-text">£9.00</span>
+                        </div>
+                        <p class="menu-item-desc-text">Thick brioche French toast topped with warm Nutella, fresh strawberries, crushed hazelnuts, and a scoop of vanilla ice cream.</p>
+                    </div>
+                    <!-- Item 4 -->
+                    <div class="menu-item-row">
+                        <div class="menu-item-top">
+                            <span class="menu-item-title-text">Apple Crumble Pancakes <span class="meal-tag" style="font-size: 0.55rem; padding: 1px 6px; margin-left: 6px; display: inline-block; background-color: #61CE70;">Veggie</span></span>
+                            <span class="menu-item-price-text">£9.50</span>
+                        </div>
+                        <p class="menu-item-desc-text">Stack of fluffy pancakes topped with spiced warm stewed apples, golden oat crumble, cinnamon drizzle, and fresh whipped cream.</p>
+                    </div>
+                    <!-- Item 5 -->
+                    <div class="menu-item-row">
+                        <div class="menu-item-top">
+                            <span class="menu-item-title-text">Berry Granola <span class="meal-tag" style="font-size: 0.55rem; padding: 1px 6px; margin-left: 6px; display: inline-block; background-color: #61CE70;">Veggie</span></span>
+                            <span class="menu-item-price-text">£7.00</span>
+                        </div>
+                        <p class="menu-item-desc-text">A lighter option featuring crunchy oats and nut granola, Greek yoghurt, layered with fresh summer berries and a drizzle of local organic honey.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Drinks Tab Panel -->
+            <div class="menu-items-panel" id="drinks">
+                <div class="menu-items-grid">
+                    <!-- Item 1 -->
+                    <div class="menu-item-row">
+                        <div class="menu-item-top">
+                            <span class="menu-item-title-text">Pistachio Latte</span>
+                            <span class="menu-item-price-text">£4.50</span>
+                        </div>
+                        <p class="menu-item-desc-text">Our signature double espresso with steamed milk, infused with premium sweet pistachio paste and topped with crushed pistachios.</p>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="menu-item-row">
+                        <div class="menu-item-top">
+                            <span class="menu-item-title-text">Spanish Latte <span class="meal-tag" style="font-size: 0.55rem; padding: 1px 6px; margin-left: 6px; display: inline-block;">Hot / Ice</span></span>
+                            <span class="menu-item-price-text">£4.20</span>
+                        </div>
+                        <p class="menu-item-desc-text">Double espresso shot and steamed milk sweetened with condensed milk. Extremely smooth and creamy.</p>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="menu-item-row">
+                        <div class="menu-item-top">
+                            <span class="menu-item-title-text">Dirty Chai Latte</span>
+                            <span class="menu-item-price-text">£4.50</span>
+                        </div>
+                        <p class="menu-item-desc-text">A warm, comforting spiced black tea chai latte, combined with a single shot of our house espresso blend.</p>
+                    </div>
+                    <!-- Item 4 -->
+                    <div class="menu-item-row">
+                        <div class="menu-item-top">
+                            <span class="menu-item-title-text">Salted Caramel Latte</span>
+                            <span class="menu-item-price-text">£4.20</span>
+                        </div>
+                        <p class="menu-item-desc-text">Smooth double espresso combined with velvety steamed milk, flavored with sweet, rich salted caramel syrup.</p>
+                    </div>
+                    <!-- Item 5 -->
+                    <div class="menu-item-row">
+                        <div class="menu-item-top">
+                            <span class="menu-item-title-text">Freshly Squeezed Orange Juice</span>
+                            <span class="menu-item-price-text">£4.00</span>
+                        </div>
+                        <p class="menu-item-desc-text">100% pure organic oranges, freshly cold-pressed to order. Naturally sweet and refreshing.</p>
+                    </div>
+                    <!-- Item 6 -->
+                    <div class="menu-item-row">
+                        <div class="menu-item-top">
+                            <span class="menu-item-title-text">Specialty Loose Tea Selection</span>
+                            <span class="menu-item-price-text">£3.50</span>
+                        </div>
+                        <p class="menu-item-desc-text">Choose from our premium organic tea selection: English Breakfast, Earl Grey, Jasmine Green, Peppermint, or Chamomile.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bottom Footer (copied from index) -->
+    <footer class="footer-bottom-bar" style="border-top: 1px solid rgba(251, 250, 247, 0.08);">
+        <div class="container">
+            <div class="footer-bottom-flex">
+                <p>&copy; 2026 The Good Brothers Cafe Lounge. All Rights Reserved.</p>
+                <p>Web Design adapted from Ma Lieu Cafe.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
